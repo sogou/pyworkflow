@@ -30,7 +30,7 @@ def http_callback(t):
     ctx = wf.series_of(t).get_context()
     ctx.state = t.get_state()
     ctx.error = t.get_error()
-    # Attention: YOU ARE NOT ALLOW TO OWN RESP AFTER THIS CALLBACK, SO MAKE A COPY
+    # Attention: YOU ARE NOT ALLOWED TO OWN RESP AFTER THIS CALLBACK, SO MAKE A COPY
     resp = t.get_resp()
     ctx.chunked = resp.is_chunked()
     ctx.keep_alive = resp.is_keep_alive()
